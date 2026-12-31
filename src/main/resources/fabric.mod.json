@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "pvz",
+  "version": "1.0.0",
+  "name": "Plants vs. Zombies",
+  "description": "Plants defend the lawn with sun-powered seed packets.",
+  "environment": "*",
+  "entrypoints": { "main": ["com.enderdevelopment.pvz.PvzMod"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}

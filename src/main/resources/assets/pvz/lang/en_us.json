@@ -1,0 +1,12 @@
+{
+  "item.pvz.sun": "Sun",
+  "item.pvz.sunflower_seed_packet": "Sunflower Seed Packet",
+  "item.pvz.peashooter_seed_packet": "Peashooter Seed Packet",
+  "item.pvz.wallnut_seed_packet": "Wall-nut Seed Packet",
+  "block.pvz.lawn_turf": "Lawn Turf",
+  "block.pvz.sunflower": "Sunflower",
+  "block.pvz.peashooter": "Peashooter",
+  "block.pvz.wallnut": "Wall-nut",
+  "entity.pvz.pvz_zombie": "PvZ Zombie",
+  "entity.pvz.conehead_zombie": "Conehead Zombie"
+}
